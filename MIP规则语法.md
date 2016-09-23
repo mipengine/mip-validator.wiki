@@ -1,3 +1,5 @@
+相关链接：
+
 * 校验框架的安装和使用方法请参考README
 * 示例校验文件请参考源码中的`rules.json`
 * 示例MIP文件请查看 <http://gitlab.baidu.com/MIP/mip-validator/tree/master/examples>。
